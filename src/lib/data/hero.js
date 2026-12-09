@@ -9,6 +9,18 @@ export const HERO = {
   "tagline": "تعلّم أكثر من الحوادث والوقائع، دون لوم.",
   "translations": "الترجمات: "
  },
+ "bn-001": {
+  "tagline": "দোষারোপ ছাড়াই দুর্ঘটনা ও ঘটনা থেকে আরও বেশি শিখুন।",
+  "translations": "অনুবাদ: "
+ },
+ "bn-bd": {
+  "tagline": "দোষারোপ ছাড়াই দুর্ঘটনা ও ঘটনা থেকে আরও বেশি শিখুন।",
+  "translations": "অনুবাদ: "
+ },
+ "bn-in": {
+  "tagline": "দোষারোপ ছাড়াই দুর্ঘটনা ও ঘটনা থেকে আরও বেশি শিখুন।",
+  "translations": "অনুবাদ: "
+ },
  "en-001": {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
@@ -51,6 +63,9 @@ export const HERO = {
 export const ENDONYMS = {
  "ar-001": "العربية",
  "ar-eg": "العربية (مصر)",
+ "bn-001": "বাংলা",
+ "bn-bd": "বাংলা (বাংলাদেশ)",
+ "bn-in": "বাংলা (ভারত)",
  "en-001": "English",
  "en-gb": "English (Great Britain)",
  "en-us": "English (United States)",

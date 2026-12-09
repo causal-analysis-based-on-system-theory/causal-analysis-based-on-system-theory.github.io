@@ -10,6 +10,9 @@
 
 - [ar-001](https://causal-analysis-based-on-system-theory.github.io/ar-001/)
 - [ar-eg](https://causal-analysis-based-on-system-theory.github.io/ar-eg/)
+- [bn-001](https://causal-analysis-based-on-system-theory.github.io/bn-001/)
+- [bn-bd](https://causal-analysis-based-on-system-theory.github.io/bn-bd/)
+- [bn-in](https://causal-analysis-based-on-system-theory.github.io/bn-in/)
 - [en-001](https://causal-analysis-based-on-system-theory.github.io/en-001/)
 - [en-gb](https://causal-analysis-based-on-system-theory.github.io/en-gb/)
 - [en-us](https://causal-analysis-based-on-system-theory.github.io/en-us/)
