@@ -130,6 +130,8 @@
 - [th-th](https://causal-analysis-based-on-system-theory.github.io/th-th/)
 - [tl-001](https://causal-analysis-based-on-system-theory.github.io/tl-001/)
 - [tl-ph](https://causal-analysis-based-on-system-theory.github.io/tl-ph/)
+- [tr-001](https://causal-analysis-based-on-system-theory.github.io/tr-001/)
+- [tr-tr](https://causal-analysis-based-on-system-theory.github.io/tr-tr/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)
