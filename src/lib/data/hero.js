@@ -417,6 +417,14 @@ export const HERO = {
   "tagline": "Учитесь больше на авариях и инцидентах, без обвинений.",
   "translations": "Переводы: "
  },
+ "sco-001": {
+  "tagline": "Lear mair frae accidents an incidents, wioot blame.",
+  "translations": "Translations: "
+ },
+ "sco-gb": {
+  "tagline": "Lear mair frae accidents an incidents, wioot blame.",
+  "translations": "Translations: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -537,6 +545,8 @@ export const ENDONYMS = {
  "ru-001": "русский",
  "ru-by": "русский (Беларусь)",
  "ru-ru": "русский (Россия)",
+ "sco-001": "Scots",
+ "sco-gb": "Scots (Great Britain)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
