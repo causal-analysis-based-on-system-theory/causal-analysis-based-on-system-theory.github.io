@@ -249,6 +249,14 @@ export const HERO = {
   "tagline": "Imparare di più da incidenti e infortuni, senza colpevolizzare.",
   "translations": "Traduzioni: "
  },
+ "ja-001": {
+  "tagline": "責任追及をせずに、事故やインシデントからより多くを学ぶ。",
+  "translations": "翻訳: "
+ },
+ "ja-jp": {
+  "tagline": "責任追及をせずに、事故やインシデントからより多くを学ぶ。",
+  "translations": "翻訳: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -327,6 +335,8 @@ export const ENDONYMS = {
  "is-is": "Íslenska (Ísland)",
  "it-001": "Italiano",
  "it-it": "Italiano (Italia)",
+ "ja-001": "日本語",
+ "ja-jp": "日本語（日本）",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
