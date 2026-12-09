@@ -433,6 +433,14 @@ export const HERO = {
   "tagline": "Učte sa viac z nehôd a incidentov, bez obviňovania.",
   "translations": "Preklady: "
  },
+ "sl-001": {
+  "tagline": "Učite se več iz nesreč in incidentov, brez obtoževanja.",
+  "translations": "Prevodi: "
+ },
+ "sl-si": {
+  "tagline": "Učite se več iz nesreč in incidentov, brez obtoževanja.",
+  "translations": "Prevodi: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -557,6 +565,8 @@ export const ENDONYMS = {
  "sco-gb": "Scots (Great Britain)",
  "sk-001": "slovenčina",
  "sk-sk": "slovenčina (Slovensko)",
+ "sl-001": "slovenščina",
+ "sl-si": "slovenščina (Slovenija)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
