@@ -1,0 +1,43 @@
+// Hand-authored hero strings (subheadline and the "Translations" label: the translated word, a colon and a space) and locale endonyms.
+/** @type {Record<string, {tagline: string, translations: string}>} */
+export const HERO = {
+ "ar-001": {
+  "tagline": "تعلّم أكثر من الحوادث والوقائع، دون لوم.",
+  "translations": "الترجمات: "
+ },
+ "ar-eg": {
+  "tagline": "تعلّم أكثر من الحوادث والوقائع، دون لوم.",
+  "translations": "الترجمات: "
+ },
+ "en-001": {
+  "tagline": "Learn more from accidents and incidents, without blame.",
+  "translations": "Translations: "
+ },
+ "en-gb": {
+  "tagline": "Learn more from accidents and incidents, without blame.",
+  "translations": "Translations: "
+ },
+ "en-us": {
+  "tagline": "Learn more from accidents and incidents, without blame.",
+  "translations": "Translations: "
+ },
+ "zh-001": {
+  "tagline": "从事故和事件中学到更多，而不追究责任。",
+  "translations": "翻译: "
+ },
+ "zh-cn": {
+  "tagline": "从事故和事件中学到更多，而不追究责任。",
+  "translations": "翻译: "
+ }
+};
+
+/** @type {Record<string, string>} */
+export const ENDONYMS = {
+ "ar-001": "العربية",
+ "ar-eg": "العربية (مصر)",
+ "en-001": "English",
+ "en-gb": "English (Great Britain)",
+ "en-us": "English (United States)",
+ "zh-001": "中文",
+ "zh-cn": "简体中文"
+};

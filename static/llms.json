@@ -1,0 +1,36 @@
+{
+  "name": "Causal Analysis based on System Theory (CAST)",
+  "summary": "CAST is an accident analysis technique that maximizes learning from accidents and incidents, based on STAMP and STPA, from Nancy G. Leveson's CAST Handbook.",
+  "site": "https://causal-analysis-based-on-system-theory.github.io",
+  "repository": "https://github.com/causal-analysis-based-on-system-theory/causal-analysis-based-on-system-theory",
+  "locales": [
+    {
+      "locale": "ar-001",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/ar-001/"
+    },
+    {
+      "locale": "ar-eg",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/ar-eg/"
+    },
+    {
+      "locale": "en-001",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/en-001/"
+    },
+    {
+      "locale": "en-gb",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/en-gb/"
+    },
+    {
+      "locale": "en-us",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/en-us/"
+    },
+    {
+      "locale": "zh-001",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/zh-001/"
+    },
+    {
+      "locale": "zh-cn",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/zh-cn/"
+    }
+  ]
+}

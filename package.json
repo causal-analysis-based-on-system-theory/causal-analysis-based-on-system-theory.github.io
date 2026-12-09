@@ -1,0 +1,48 @@
+{
+	"name": "causal-analysis-based-on-system-theory.github.io",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Causal Analysis based on System Theory (CAST) — published website (SvelteKit + Lily Design System)",
+	"scripts": {
+		"dev": "node scripts/generate-llms.mjs && node scripts/generate-sitemap.mjs && vite dev",
+		"build": "node scripts/generate-llms.mjs && node scripts/generate-sitemap.mjs && vite build",
+		"preview": "vite preview",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"llms": "node scripts/generate-llms.mjs",
+		"sitemap": "node scripts/generate-sitemap.mjs",
+		"locales": "node scripts/sync-locales.mjs",
+		"content": "node scripts/sync-locales.mjs && node scripts/generate-search-index.mjs && node scripts/generate-llms.mjs && node scripts/generate-sitemap.mjs",
+		"verify": "node scripts/check-built-site.mjs"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"svelte": "^5.60.2",
+		"svelte-check": "^4.7.9",
+		"typescript": "^6.0.3",
+		"vite": "^8.4.1"
+	},
+	"dependencies": {
+		"@lilydesignsystem/svelte-headless": "^0.11.0",
+		"@lilydesignsystem/svelte-locale-picker": "^0.3.3",
+		"@lilydesignsystem/svelte-picker-bar": "^0.7.0",
+		"@lilydesignsystem/svelte-share-picker": "^0.3.2",
+		"@lilydesignsystem/svelte-text-size-picker": "^0.3.2",
+		"@lilydesignsystem/svelte-theme-picker": "^0.4.0",
+		"marked": "^18.4.0"
+	},
+	"pnpm": {
+		"ignoredBuiltDependencies": [
+			"esbuild"
+		],
+		"onlyBuiltDependencies": [
+			"esbuild"
+		]
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	}
+}

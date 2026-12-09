@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://causal-analysis-based-on-system-theory.github.io/sitemap.xml
