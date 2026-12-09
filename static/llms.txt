@@ -49,6 +49,8 @@
 - [fr-ca](https://causal-analysis-based-on-system-theory.github.io/fr-ca/)
 - [fr-fr](https://causal-analysis-based-on-system-theory.github.io/fr-fr/)
 - [fr-lu](https://causal-analysis-based-on-system-theory.github.io/fr-lu/)
+- [ga-001](https://causal-analysis-based-on-system-theory.github.io/ga-001/)
+- [ga-ie](https://causal-analysis-based-on-system-theory.github.io/ga-ie/)
 - [hi-001](https://causal-analysis-based-on-system-theory.github.io/hi-001/)
 - [hi-in](https://causal-analysis-based-on-system-theory.github.io/hi-in/)
 - [hi-np](https://causal-analysis-based-on-system-theory.github.io/hi-np/)

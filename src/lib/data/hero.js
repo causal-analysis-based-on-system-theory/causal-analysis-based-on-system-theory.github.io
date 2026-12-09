@@ -165,6 +165,14 @@ export const HERO = {
   "tagline": "Tirez davantage d’enseignements des incidents et des accidents, sans blâme.",
   "translations": "Traductions : "
  },
+ "ga-001": {
+  "tagline": "Foghlaim níos mó as teagmhais agus as timpistí, gan milleán.",
+  "translations": "Aistriúcháin: "
+ },
+ "ga-ie": {
+  "tagline": "Foghlaim níos mó as teagmhais agus as timpistí, gan milleán.",
+  "translations": "Aistriúcháin: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -234,6 +242,8 @@ export const ENDONYMS = {
  "fr-ca": "français (Canada)",
  "fr-fr": "français (France)",
  "fr-lu": "français (Luxembourg)",
+ "ga-001": "Gaeilge",
+ "ga-ie": "Gaeilge (Éire)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
