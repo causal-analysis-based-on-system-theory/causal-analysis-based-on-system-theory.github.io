@@ -133,6 +133,10 @@ export const HERO = {
   "tagline": "Ikasi gehiago istripuei eta gorabeherei buruz, errua leporatu gabe.",
   "translations": "Itzulpenak: "
  },
+ "fa-001": {
+  "tagline": "بیشتر دربارهٔ حوادث و رویدادها بیاموزید، بدون سرزنش.",
+  "translations": "ترجمه‌ها: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -194,6 +198,7 @@ export const ENDONYMS = {
  "et-ee": "Eesti (Eesti)",
  "eu-001": "Euskara",
  "eu-es": "Euskara (Espainia)",
+ "fa-001": "فارسی",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
