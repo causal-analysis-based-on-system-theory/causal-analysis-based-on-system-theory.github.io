@@ -285,6 +285,14 @@ export const HERO = {
   "tagline": "비난 없이 사고와 사건으로부터 더 많이 배우십시오.",
   "translations": "번역: "
  },
+ "kw-001": {
+  "tagline": "Dyskewgh moy dhyworth troglammow ha hwarvosow, heb yrgh.",
+  "translations": "Treylyansow: "
+ },
+ "kw-gb": {
+  "tagline": "Dyskewgh moy dhyworth troglammow ha hwarvosow, heb yrgh.",
+  "translations": "Treylyansow: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -372,6 +380,8 @@ export const ENDONYMS = {
  "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
  "ko-001": "한국어",
  "ko-kr": "한국어 (대한민국)",
+ "kw-001": "Kernewek",
+ "kw-gb": "Kernewek (Breten Veur)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
