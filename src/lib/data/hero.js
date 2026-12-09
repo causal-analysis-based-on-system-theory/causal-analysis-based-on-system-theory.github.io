@@ -333,6 +333,10 @@ export const HERO = {
   "tagline": "दोषारोपाशिवाय अपघात आणि घटनांमधून अधिक शिका.",
   "translations": "भाषांतरे: "
  },
+ "ms-001": {
+  "tagline": "Belajar lebih banyak daripada kemalangan dan insiden, tanpa menyalahkan.",
+  "translations": "Terjemahan: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -432,6 +436,7 @@ export const ENDONYMS = {
  "lv-lv": "latviešu (Latvija)",
  "mr-001": "मराठी",
  "mr-in": "मराठी (भारत)",
+ "ms-001": "Bahasa Melayu",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
