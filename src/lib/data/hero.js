@@ -457,6 +457,14 @@ export const HERO = {
   "tagline": "Jifunze zaidi kutokana na ajali na matukio, bila lawama.",
   "translations": "Tafsiri: "
  },
+ "ta-001": {
+  "tagline": "குற்றம் சாட்டாமல், விபத்துகள் மற்றும் நிகழ்வுகளிலிருந்து மேலும் கற்றுக்கொள்ளுங்கள்.",
+  "translations": "மொழிபெயர்ப்புகள்: "
+ },
+ "ta-in": {
+  "tagline": "குற்றம் சாட்டாமல், விபத்துகள் மற்றும் நிகழ்வுகளிலிருந்து மேலும் கற்றுக்கொள்ளுங்கள்.",
+  "translations": "மொழிபெயர்ப்புகள்: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -587,6 +595,8 @@ export const ENDONYMS = {
  "sv-se": "svenska (Sverige)",
  "sw-001": "Kiswahili",
  "sw-tz": "Kiswahili (Tanzania)",
+ "ta-001": "தமிழ்",
+ "ta-in": "தமிழ் (இந்தியா)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
