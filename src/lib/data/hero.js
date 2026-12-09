@@ -137,6 +137,14 @@ export const HERO = {
   "tagline": "بیشتر دربارهٔ حوادث و رویدادها بیاموزید، بدون سرزنش.",
   "translations": "ترجمه‌ها: "
  },
+ "fi-001": {
+  "tagline": "Oppikaa enemmän vaaratilanteista ja onnettomuuksista ilman syyllistämistä.",
+  "translations": "Käännökset: "
+ },
+ "fi-fi": {
+  "tagline": "Oppikaa enemmän vaaratilanteista ja onnettomuuksista ilman syyllistämistä.",
+  "translations": "Käännökset: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -199,6 +207,8 @@ export const ENDONYMS = {
  "eu-001": "Euskara",
  "eu-es": "Euskara (Espainia)",
  "fa-001": "فارسی",
+ "fi-001": "suomi",
+ "fi-fi": "suomi (Suomi)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
