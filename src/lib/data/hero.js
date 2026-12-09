@@ -105,6 +105,18 @@ export const HERO = {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
  },
+ "es-001": {
+  "tagline": "Aprenda más de los accidentes e incidentes, sin culpar.",
+  "translations": "Traducciones: "
+ },
+ "es-es": {
+  "tagline": "Aprenda más de los accidentes e incidentes, sin culpar.",
+  "translations": "Traducciones: "
+ },
+ "es-mx": {
+  "tagline": "Aprenda más de los accidentes e incidentes, sin culpar.",
+  "translations": "Traducciones: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -159,6 +171,9 @@ export const ENDONYMS = {
  "en-gb": "English (Great Britain)",
  "en-ie": "English (Ireland)",
  "en-us": "English (United States)",
+ "es-001": "Español",
+ "es-es": "Español (España)",
+ "es-mx": "Español (México)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
