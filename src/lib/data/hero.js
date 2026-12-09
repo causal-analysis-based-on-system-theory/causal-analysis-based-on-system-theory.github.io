@@ -301,6 +301,14 @@ export const HERO = {
   "tagline": "Léiert méi aus Accidenter an Tëschefäll, ouni Schëllzouweisung.",
   "translations": "Iwwersetzungen: "
  },
+ "lo-001": {
+  "tagline": "ຮຽນຮູ້ຈາກອຸບັດຕິເຫດ ແລະ ເຫດການຕ່າງໆ ໃຫ້ຫຼາຍຂຶ້ນ ໂດຍບໍ່ຕຳໜິ.",
+  "translations": "ການແປ: "
+ },
+ "lo-la": {
+  "tagline": "ຮຽນຮູ້ຈາກອຸບັດຕິເຫດ ແລະ ເຫດການຕ່າງໆ ໃຫ້ຫຼາຍຂຶ້ນ ໂດຍບໍ່ຕຳໜິ.",
+  "translations": "ການແປ: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -392,6 +400,8 @@ export const ENDONYMS = {
  "kw-gb": "Kernewek (Breten Veur)",
  "lb-001": "Lëtzebuergesch",
  "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
+ "lo-001": "ພາສາລາວ",
+ "lo-la": "ພາສາລາວ (ລາວ)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
