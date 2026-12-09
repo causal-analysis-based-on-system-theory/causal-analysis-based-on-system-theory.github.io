@@ -261,6 +261,14 @@ export const HERO = {
   "tagline": "Sinau luwih akeh saka insiden lan kacilakan, tanpa nyalahake.",
   "translations": "Terjemahan: "
  },
+ "km-001": {
+  "tagline": "រៀនបន្ថែមពីឧប្បត្តិហេតុ និងគ្រោះថ្នាក់ ដោយមិនស្តីបន្ទោស។",
+  "translations": "ការបកប្រែ៖ "
+ },
+ "km-kh": {
+  "tagline": "រៀនបន្ថែមពីឧប្បត្តិហេតុ និងគ្រោះថ្នាក់ ដោយមិនស្តីបន្ទោស។",
+  "translations": "ការបកប្រែ៖ "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -342,6 +350,8 @@ export const ENDONYMS = {
  "ja-001": "日本語",
  "ja-jp": "日本語（日本）",
  "jv-001": "Basa Jawa",
+ "km-001": "ភាសាខ្មែរ",
+ "km-kh": "ភាសាខ្មែរ (កម្ពុជា)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
