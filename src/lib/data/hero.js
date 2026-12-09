@@ -29,6 +29,18 @@ export const HERO = {
   "tagline": "Učte se více z nehod a incidentů bez obviňování.",
   "translations": "Překlady: "
  },
+ "cy-001": {
+  "tagline": "Dysgwch fwy o ddamweiniau a digwyddiadau heb feio.",
+  "translations": "Cyfieithiadau: "
+ },
+ "cy-ar": {
+  "tagline": "Dysgwch fwy o ddamweiniau a digwyddiadau heb feio.",
+  "translations": "Cyfieithiadau: "
+ },
+ "cy-gb": {
+  "tagline": "Dysgwch fwy o ddamweiniau a digwyddiadau heb feio.",
+  "translations": "Cyfieithiadau: "
+ },
  "en-001": {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
@@ -76,6 +88,9 @@ export const ENDONYMS = {
  "bn-in": "বাংলা (ভারত)",
  "cs-001": "čeština",
  "cs-cz": "čeština (Česko)",
+ "cy-001": "Cymraeg",
+ "cy-ar": "Cymraeg (Yr Ariannin)",
+ "cy-gb": "Cymraeg (Y Deyrnas Unedig)",
  "en-001": "English",
  "en-gb": "English (Great Britain)",
  "en-us": "English (United States)",
