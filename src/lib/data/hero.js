@@ -481,6 +481,14 @@ export const HERO = {
   "tagline": "เรียนรู้จากอุบัติเหตุและเหตุการณ์ต่าง ๆ ให้มากขึ้น โดยไม่กล่าวโทษ",
   "translations": "คำแปล: "
  },
+ "tl-001": {
+  "tagline": "Matuto nang higit pa mula sa mga aksidente at insidente, nang walang sisihan.",
+  "translations": "Mga Salin: "
+ },
+ "tl-ph": {
+  "tagline": "Matuto nang higit pa mula sa mga aksidente at insidente, nang walang sisihan.",
+  "translations": "Mga Salin: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -617,6 +625,8 @@ export const ENDONYMS = {
  "te-in": "తెలుగు (భారతదేశం)",
  "th-001": "ไทย",
  "th-th": "ไทย (ประเทศไทย)",
+ "tl-001": "Tagalog",
+ "tl-ph": "Tagalog (Pilipinas)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
