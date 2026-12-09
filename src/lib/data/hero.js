@@ -525,6 +525,14 @@ export const HERO = {
   "tagline": "从事故搭事件里多学点经验，覅追究责任。",
   "translations": "翻译："
  },
+ "yue-001": {
+  "tagline": "由意外同事件度學多啲，唔使怪人。",
+  "translations": "翻譯："
+ },
+ "yue-hk": {
+  "tagline": "由意外同事件度學多啲，唔使怪人。",
+  "translations": "翻譯："
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -672,6 +680,8 @@ export const ENDONYMS = {
  "vi-vn": "Tiếng Việt (Việt Nam)",
  "wuu-001": "吴语",
  "wuu-cn": "吴语（中国）",
+ "yue-001": "粵語",
+ "yue-hk": "粵語（香港）",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
