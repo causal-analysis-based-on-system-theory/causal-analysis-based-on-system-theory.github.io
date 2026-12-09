@@ -135,6 +135,8 @@
 - [uk-001](https://causal-analysis-based-on-system-theory.github.io/uk-001/)
 - [ur-001](https://causal-analysis-based-on-system-theory.github.io/ur-001/)
 - [ur-pk](https://causal-analysis-based-on-system-theory.github.io/ur-pk/)
+- [vi-001](https://causal-analysis-based-on-system-theory.github.io/vi-001/)
+- [vi-vn](https://causal-analysis-based-on-system-theory.github.io/vi-vn/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)

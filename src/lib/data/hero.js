@@ -509,6 +509,14 @@ export const HERO = {
   "tagline": "حادثات اور واقعات سے الزام تراشی کے بغیر مزید سیکھیں۔",
   "translations": "تراجم: "
  },
+ "vi-001": {
+  "tagline": "Học hỏi nhiều hơn từ các tai nạn và sự cố, không đổ lỗi.",
+  "translations": "Bản dịch: "
+ },
+ "vi-vn": {
+  "tagline": "Học hỏi nhiều hơn từ các tai nạn và sự cố, không đổ lỗi.",
+  "translations": "Bản dịch: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -652,6 +660,8 @@ export const ENDONYMS = {
  "uk-001": "українська",
  "ur-001": "اردو",
  "ur-pk": "اردو (پاکستان)",
+ "vi-001": "Tiếng Việt",
+ "vi-vn": "Tiếng Việt (Việt Nam)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
