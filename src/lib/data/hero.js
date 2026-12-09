@@ -173,6 +173,14 @@ export const HERO = {
   "tagline": "Foghlaim níos mó as teagmhais agus as timpistí, gan milleán.",
   "translations": "Aistriúcháin: "
  },
+ "gd-001": {
+  "tagline": "Ionnsaich barrachd à tachartasan is tubaistean, gun choire.",
+  "translations": "Eadar-theangachaidhean: "
+ },
+ "gd-gb": {
+  "tagline": "Ionnsaich barrachd à tachartasan is tubaistean, gun choire.",
+  "translations": "Eadar-theangachaidhean: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -244,6 +252,8 @@ export const ENDONYMS = {
  "fr-lu": "français (Luxembourg)",
  "ga-001": "Gaeilge",
  "ga-ie": "Gaeilge (Éire)",
+ "gd-001": "Gàidhlig",
+ "gd-gb": "Gàidhlig (Alba)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
