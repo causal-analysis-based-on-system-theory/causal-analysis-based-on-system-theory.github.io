@@ -385,6 +385,18 @@ export const HERO = {
   "tagline": "Ucz się więcej z wypadków i incydentów, bez obwiniania.",
   "translations": "Tłumaczenia: "
  },
+ "pt-001": {
+  "tagline": "Aprenda mais com acidentes e incidentes, sem culpa.",
+  "translations": "Traduções: "
+ },
+ "pt-br": {
+  "tagline": "Aprenda mais com acidentes e incidentes, sem culpa.",
+  "translations": "Traduções: "
+ },
+ "pt-pt": {
+  "tagline": "Aprenda mais com acidentes e incidentes, sem culpa.",
+  "translations": "Traduções: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -497,6 +509,9 @@ export const ENDONYMS = {
  "pcm-ng": "Naijá (Naijíria)",
  "pl-001": "polski",
  "pl-pl": "polski (Polska)",
+ "pt-001": "português",
+ "pt-br": "português (Brasil)",
+ "pt-pt": "português (Portugal)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
