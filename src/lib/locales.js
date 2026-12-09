@@ -2,7 +2,7 @@
 // its URL slug and source directory under ../locales/ is the lowercase form
 // with "_" replaced by "-". The bare "en" maps to the source-of-truth
 // locale "en-001" (a copy of en-us).
-export const LOCALES = ['ar_001', 'ar_DZ', 'ar_EG', 'bg_001', 'bg_BG', 'bh_001', 'bn_001', 'bn_BD', 'bn_IN', 'cs_001', 'cs_CZ', 'cy_001', 'cy_AR', 'cy_GB', 'da_001', 'da_DK', 'de_001', 'de_AT', 'de_DE', 'el_001', 'el_CY', 'el_GR', 'en', 'en_GB', 'en_IE', 'en_US', 'es_001', 'es_ES', 'es_MX', 'et_001', 'et_EE', 'eu_001', 'eu_ES', 'fa_001', 'fi_001', 'fi_FI', 'fr_001', 'fr_BE', 'fr_CA', 'fr_FR', 'fr_LU', 'ga_001', 'ga_IE', 'gd_001', 'gd_GB', 'gu_001', 'ha_001', 'he_001', 'hi_001', 'hi_IN', 'hi_NP', 'hr_001', 'hr_HR', 'hu_001', 'hu_HU', 'id_001', 'id_ID', 'id_MY', 'is_001', 'is_IS', 'it_001', 'it_IT', 'ja_001', 'ja_JP', 'jv_001', 'km_001', 'km_KH', 'kn_001', 'kn_IN', 'zh_001', 'zh_CN', 'zh_TW'];
+export const LOCALES = ['ar_001', 'ar_DZ', 'ar_EG', 'bg_001', 'bg_BG', 'bh_001', 'bn_001', 'bn_BD', 'bn_IN', 'cs_001', 'cs_CZ', 'cy_001', 'cy_AR', 'cy_GB', 'da_001', 'da_DK', 'de_001', 'de_AT', 'de_DE', 'el_001', 'el_CY', 'el_GR', 'en', 'en_GB', 'en_IE', 'en_US', 'es_001', 'es_ES', 'es_MX', 'et_001', 'et_EE', 'eu_001', 'eu_ES', 'fa_001', 'fi_001', 'fi_FI', 'fr_001', 'fr_BE', 'fr_CA', 'fr_FR', 'fr_LU', 'ga_001', 'ga_IE', 'gd_001', 'gd_GB', 'gu_001', 'ha_001', 'he_001', 'hi_001', 'hi_IN', 'hi_NP', 'hr_001', 'hr_HR', 'hu_001', 'hu_HU', 'id_001', 'id_ID', 'id_MY', 'is_001', 'is_IS', 'it_001', 'it_IT', 'ja_001', 'ja_JP', 'jv_001', 'km_001', 'km_KH', 'kn_001', 'kn_IN', 'ko_001', 'ko_KR', 'zh_001', 'zh_CN', 'zh_TW'];
 
 export const DEFAULT_LOCALE = 'en';
 
