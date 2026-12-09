@@ -92,7 +92,7 @@ L-għan tal-analiżi huwa li jiġu identifikati l-limitazzjonijiet tal-istruttur
 
   <ol type="1">
    
-   <li>Komunikazzjoni u kkoordinar</li>
+   <li>Komunikazzjoni u koordinazzjoni</li>
 
    <li>Sistema ta' Informazzjoni dwar is-Sigurtà (Safety Information System, SIS)</li>
 

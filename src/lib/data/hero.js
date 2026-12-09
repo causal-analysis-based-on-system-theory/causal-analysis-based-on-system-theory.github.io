@@ -345,6 +345,14 @@ export const HERO = {
   "tagline": "Tgħallem aktar mill-inċidenti u l-ġrajjiet, mingħajr ħtija.",
   "translations": "Traduzzjonijiet: "
  },
+ "nb-001": {
+  "tagline": "Lær mer av ulykker og hendelser, uten skyldfordeling.",
+  "translations": "Oversettelser: "
+ },
+ "nb-no": {
+  "tagline": "Lær mer av ulykker og hendelser, uten skyldfordeling.",
+  "translations": "Oversettelser: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -447,6 +455,8 @@ export const ENDONYMS = {
  "ms-001": "Bahasa Melayu",
  "mt-001": "Malti",
  "mt-mt": "Malti (Malta)",
+ "nb-001": "norsk bokmål",
+ "nb-no": "norsk bokmål (Norge)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
