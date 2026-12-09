@@ -65,6 +65,18 @@ export const HERO = {
   "tagline": "Lær mere af ulykker og hændelser uden at give skyld.",
   "translations": "Oversættelser: "
  },
+ "de-001": {
+  "tagline": "Mehr aus Unfällen und Vorfällen lernen – ohne Schuldzuweisung.",
+  "translations": "Übersetzungen: "
+ },
+ "de-at": {
+  "tagline": "Mehr aus Unfällen und Vorfällen lernen – ohne Schuldzuweisung.",
+  "translations": "Übersetzungen: "
+ },
+ "de-de": {
+  "tagline": "Mehr aus Unfällen und Vorfällen lernen – ohne Schuldzuweisung.",
+  "translations": "Übersetzungen: "
+ },
  "en-001": {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
@@ -121,6 +133,9 @@ export const ENDONYMS = {
  "cy-gb": "Cymraeg (Y Deyrnas Unedig)",
  "da-001": "dansk",
  "da-dk": "dansk (Danmark)",
+ "de-001": "Deutsch",
+ "de-at": "Deutsch (Österreich)",
+ "de-de": "Deutsch (Deutschland)",
  "en-001": "English",
  "en-gb": "English (Great Britain)",
  "en-us": "English (United States)",
