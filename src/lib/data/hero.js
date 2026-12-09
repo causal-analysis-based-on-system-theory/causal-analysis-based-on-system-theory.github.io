@@ -309,6 +309,14 @@ export const HERO = {
   "tagline": "ຮຽນຮູ້ຈາກອຸບັດຕິເຫດ ແລະ ເຫດການຕ່າງໆ ໃຫ້ຫຼາຍຂຶ້ນ ໂດຍບໍ່ຕຳໜິ.",
   "translations": "ການແປ: "
  },
+ "lt-001": {
+  "tagline": "Daugiau mokykitės iš nelaimingų atsitikimų ir incidentų be kaltinimų.",
+  "translations": "Vertimai: "
+ },
+ "lt-lt": {
+  "tagline": "Daugiau mokykitės iš nelaimingų atsitikimų ir incidentų be kaltinimų.",
+  "translations": "Vertimai: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -402,6 +410,8 @@ export const ENDONYMS = {
  "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
  "lo-001": "ພາສາລາວ",
  "lo-la": "ພາສາລາວ (ລາວ)",
+ "lt-001": "lietuvių",
+ "lt-lt": "lietuvių (Lietuva)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
