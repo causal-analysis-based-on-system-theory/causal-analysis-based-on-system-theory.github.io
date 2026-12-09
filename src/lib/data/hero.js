@@ -337,6 +337,14 @@ export const HERO = {
   "tagline": "Belajar lebih banyak daripada kemalangan dan insiden, tanpa menyalahkan.",
   "translations": "Terjemahan: "
  },
+ "mt-001": {
+  "tagline": "Tgħallem aktar mill-inċidenti u l-ġrajjiet, mingħajr ħtija.",
+  "translations": "Traduzzjonijiet: "
+ },
+ "mt-mt": {
+  "tagline": "Tgħallem aktar mill-inċidenti u l-ġrajjiet, mingħajr ħtija.",
+  "translations": "Traduzzjonijiet: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -437,6 +445,8 @@ export const ENDONYMS = {
  "mr-001": "मराठी",
  "mr-in": "मराठी (भारत)",
  "ms-001": "Bahasa Melayu",
+ "mt-001": "Malti",
+ "mt-mt": "Malti (Malta)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
