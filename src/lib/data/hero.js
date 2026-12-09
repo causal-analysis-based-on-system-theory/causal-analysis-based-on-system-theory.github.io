@@ -233,6 +233,14 @@ export const HERO = {
   "tagline": "Belajar lebih banyak dari insiden dan kecelakaan, tanpa menyalahkan.",
   "translations": "Terjemahan: "
  },
+ "is-001": {
+  "tagline": "Lærðu meira af atvikum og slysum, án sakaráburðar.",
+  "translations": "Þýðingar: "
+ },
+ "is-is": {
+  "tagline": "Lærðu meira af atvikum og slysum, án sakaráburðar.",
+  "translations": "Þýðingar: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -307,6 +315,8 @@ export const ENDONYMS = {
  "id-001": "Bahasa Indonesia",
  "id-id": "Bahasa Indonesia (Indonesia)",
  "id-my": "Bahasa Indonesia (Malaysia)",
+ "is-001": "Íslenska",
+ "is-is": "Íslenska (Ísland)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"

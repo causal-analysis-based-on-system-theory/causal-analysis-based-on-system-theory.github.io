@@ -66,6 +66,8 @@
 - [id-001](https://causal-analysis-based-on-system-theory.github.io/id-001/)
 - [id-id](https://causal-analysis-based-on-system-theory.github.io/id-id/)
 - [id-my](https://causal-analysis-based-on-system-theory.github.io/id-my/)
+- [is-001](https://causal-analysis-based-on-system-theory.github.io/is-001/)
+- [is-is](https://causal-analysis-based-on-system-theory.github.io/is-is/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)
