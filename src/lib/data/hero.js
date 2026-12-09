@@ -97,6 +97,10 @@ export const HERO = {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
  },
+ "en-ie": {
+  "tagline": "Learn more from accidents and incidents, without blame.",
+  "translations": "Translations: "
+ },
  "en-us": {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
@@ -153,6 +157,7 @@ export const ENDONYMS = {
  "el-gr": "Ελληνικά (Ελλάδα)",
  "en-001": "English",
  "en-gb": "English (Great Britain)",
+ "en-ie": "English (Ireland)",
  "en-us": "English (United States)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
