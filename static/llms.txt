@@ -137,6 +137,8 @@
 - [ur-pk](https://causal-analysis-based-on-system-theory.github.io/ur-pk/)
 - [vi-001](https://causal-analysis-based-on-system-theory.github.io/vi-001/)
 - [vi-vn](https://causal-analysis-based-on-system-theory.github.io/vi-vn/)
+- [wuu-001](https://causal-analysis-based-on-system-theory.github.io/wuu-001/)
+- [wuu-cn](https://causal-analysis-based-on-system-theory.github.io/wuu-cn/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)

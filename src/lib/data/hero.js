@@ -517,6 +517,14 @@ export const HERO = {
   "tagline": "Học hỏi nhiều hơn từ các tai nạn và sự cố, không đổ lỗi.",
   "translations": "Bản dịch: "
  },
+ "wuu-001": {
+  "tagline": "从事故搭事件里多学点经验，覅追究责任。",
+  "translations": "翻译："
+ },
+ "wuu-cn": {
+  "tagline": "从事故搭事件里多学点经验，覅追究责任。",
+  "translations": "翻译："
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -662,6 +670,8 @@ export const ENDONYMS = {
  "ur-pk": "اردو (پاکستان)",
  "vi-001": "Tiếng Việt",
  "vi-vn": "Tiếng Việt (Việt Nam)",
+ "wuu-001": "吴语",
+ "wuu-cn": "吴语（中国）",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
