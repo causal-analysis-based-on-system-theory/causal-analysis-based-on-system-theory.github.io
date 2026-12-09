@@ -425,6 +425,14 @@ export const HERO = {
   "tagline": "Lear mair frae accidents an incidents, wioot blame.",
   "translations": "Translations: "
  },
+ "sk-001": {
+  "tagline": "Učte sa viac z nehôd a incidentov, bez obviňovania.",
+  "translations": "Preklady: "
+ },
+ "sk-sk": {
+  "tagline": "Učte sa viac z nehôd a incidentov, bez obviňovania.",
+  "translations": "Preklady: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -547,6 +555,8 @@ export const ENDONYMS = {
  "ru-ru": "русский (Россия)",
  "sco-001": "Scots",
  "sco-gb": "Scots (Great Britain)",
+ "sk-001": "slovenčina",
+ "sk-sk": "slovenčina (Slovensko)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"

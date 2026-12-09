@@ -114,6 +114,8 @@
 - [ru-ru](https://causal-analysis-based-on-system-theory.github.io/ru-ru/)
 - [sco-001](https://causal-analysis-based-on-system-theory.github.io/sco-001/)
 - [sco-gb](https://causal-analysis-based-on-system-theory.github.io/sco-gb/)
+- [sk-001](https://causal-analysis-based-on-system-theory.github.io/sk-001/)
+- [sk-sk](https://causal-analysis-based-on-system-theory.github.io/sk-sk/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)
