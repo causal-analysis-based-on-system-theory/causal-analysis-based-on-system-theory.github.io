@@ -317,6 +317,14 @@ export const HERO = {
   "tagline": "Daugiau mokykitės iš nelaimingų atsitikimų ir incidentų be kaltinimų.",
   "translations": "Vertimai: "
  },
+ "lv-001": {
+  "tagline": "Mācieties vairāk no negadījumiem un incidentiem bez vainošanas.",
+  "translations": "Tulkojumi: "
+ },
+ "lv-lv": {
+  "tagline": "Mācieties vairāk no negadījumiem un incidentiem bez vainošanas.",
+  "translations": "Tulkojumi: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -412,6 +420,8 @@ export const ENDONYMS = {
  "lo-la": "ພາສາລາວ (ລາວ)",
  "lt-001": "lietuvių",
  "lt-lt": "lietuvių (Lietuva)",
+ "lv-001": "latviešu",
+ "lv-lv": "latviešu (Latvija)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
