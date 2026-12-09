@@ -189,6 +189,10 @@ export const HERO = {
   "tagline": "Ku ƙara koyo daga abubuwan da suka faru da hadura, ba tare da zargi ba.",
   "translations": "Fassarori: "
  },
+ "he-001": {
+  "tagline": "ללמוד יותר מאירועים ומתאונות, ללא האשמה.",
+  "translations": "תרגומים: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -264,6 +268,7 @@ export const ENDONYMS = {
  "gd-gb": "Gàidhlig (Alba)",
  "gu-001": "ગુજરાતી",
  "ha-001": "Hausa",
+ "he-001": "עברית",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
