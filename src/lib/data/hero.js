@@ -257,6 +257,10 @@ export const HERO = {
   "tagline": "責任追及をせずに、事故やインシデントからより多くを学ぶ。",
   "translations": "翻訳: "
  },
+ "jv-001": {
+  "tagline": "Sinau luwih akeh saka insiden lan kacilakan, tanpa nyalahake.",
+  "translations": "Terjemahan: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -337,6 +341,7 @@ export const ENDONYMS = {
  "it-it": "Italiano (Italia)",
  "ja-001": "日本語",
  "ja-jp": "日本語（日本）",
+ "jv-001": "Basa Jawa",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
