@@ -2,7 +2,7 @@
 // its URL slug and source directory under ../locales/ is the lowercase form
 // with "_" replaced by "-". The bare "en" maps to the source-of-truth
 // locale "en-001" (a copy of en-us).
-export const LOCALES = ['ar_001', 'ar_EG', 'en', 'en_GB', 'en_US', 'zh_001', 'zh_CN', 'zh_TW'];
+export const LOCALES = ['ar_001', 'ar_EG', 'en', 'en_GB', 'en_US', 'hi_001', 'hi_IN', 'hi_NP', 'zh_001', 'zh_CN', 'zh_TW'];
 
 export const DEFAULT_LOCALE = 'en';
 

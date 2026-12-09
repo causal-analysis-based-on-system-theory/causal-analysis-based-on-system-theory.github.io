@@ -21,17 +21,29 @@ export const HERO = {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
  },
+ "hi-001": {
+  "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
+  "translations": "अनुवाद: "
+ },
+ "hi-in": {
+  "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
+  "translations": "अनुवाद: "
+ },
+ "hi-np": {
+  "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
+  "translations": "अनुवाद: "
+ },
  "zh-001": {
+  "tagline": "从事故和事件中学到更多，而不追究责任。",
+  "translations": "翻译: "
+ },
+ "zh-cn": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
  },
  "zh-tw": {
   "tagline": "從事故和事件中學到更多，而不追究責任。",
   "translations": "翻譯: "
- },
- "zh-cn": {
-  "tagline": "从事故和事件中学到更多，而不追究责任。",
-  "translations": "翻译: "
  }
 };
 
@@ -42,6 +54,9 @@ export const ENDONYMS = {
  "en-001": "English",
  "en-gb": "English (Great Britain)",
  "en-us": "English (United States)",
+ "hi-001": "हिन्दी",
+ "hi-in": "हिन्दी (भारत)",
+ "hi-np": "हिन्दी (नेपाल)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
