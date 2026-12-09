@@ -21,6 +21,8 @@
 - [cy-001](https://causal-analysis-based-on-system-theory.github.io/cy-001/)
 - [cy-ar](https://causal-analysis-based-on-system-theory.github.io/cy-ar/)
 - [cy-gb](https://causal-analysis-based-on-system-theory.github.io/cy-gb/)
+- [da-001](https://causal-analysis-based-on-system-theory.github.io/da-001/)
+- [da-dk](https://causal-analysis-based-on-system-theory.github.io/da-dk/)
 - [en-001](https://causal-analysis-based-on-system-theory.github.io/en-001/)
 - [en-gb](https://causal-analysis-based-on-system-theory.github.io/en-gb/)
 - [en-us](https://causal-analysis-based-on-system-theory.github.io/en-us/)

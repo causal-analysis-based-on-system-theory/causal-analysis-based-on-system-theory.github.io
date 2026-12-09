@@ -53,6 +53,14 @@ export const HERO = {
   "tagline": "Dysgwch fwy o ddamweiniau a digwyddiadau heb feio.",
   "translations": "Cyfieithiadau: "
  },
+ "da-001": {
+  "tagline": "Lær mere af ulykker og hændelser uden at give skyld.",
+  "translations": "Oversættelser: "
+ },
+ "da-dk": {
+  "tagline": "Lær mere af ulykker og hændelser uden at give skyld.",
+  "translations": "Oversættelser: "
+ },
  "en-001": {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
@@ -106,6 +114,8 @@ export const ENDONYMS = {
  "cy-001": "Cymraeg",
  "cy-ar": "Cymraeg (Yr Ariannin)",
  "cy-gb": "Cymraeg (Y Deyrnas Unedig)",
+ "da-001": "dansk",
+ "da-dk": "dansk (Danmark)",
  "en-001": "English",
  "en-gb": "English (Great Britain)",
  "en-us": "English (United States)",
