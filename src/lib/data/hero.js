@@ -5,6 +5,10 @@ export const HERO = {
   "tagline": "تعلّم أكثر من الحوادث والوقائع، دون لوم.",
   "translations": "الترجمات: "
  },
+ "ar-dz": {
+  "tagline": "تعلّم أكثر من الحوادث والوقائع، دون لوم.",
+  "translations": "الترجمات: "
+ },
  "ar-eg": {
   "tagline": "تعلّم أكثر من الحوادث والوقائع، دون لوم.",
   "translations": "الترجمات: "
@@ -82,6 +86,7 @@ export const HERO = {
 /** @type {Record<string, string>} */
 export const ENDONYMS = {
  "ar-001": "العربية",
+ "ar-dz": "العربية (الجزائر)",
  "ar-eg": "العربية (مصر)",
  "bn-001": "বাংলা",
  "bn-bd": "বাংলা (বাংলাদেশ)",
