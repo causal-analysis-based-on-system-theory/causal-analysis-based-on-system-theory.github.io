@@ -449,6 +449,14 @@ export const HERO = {
   "tagline": "Lär dig mer av olyckor och incidenter, utan skuldbeläggning.",
   "translations": "Översättningar: "
  },
+ "sw-001": {
+  "tagline": "Jifunze zaidi kutokana na ajali na matukio, bila lawama.",
+  "translations": "Tafsiri: "
+ },
+ "sw-tz": {
+  "tagline": "Jifunze zaidi kutokana na ajali na matukio, bila lawama.",
+  "translations": "Tafsiri: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -577,6 +585,8 @@ export const ENDONYMS = {
  "sl-si": "slovenščina (Slovenija)",
  "sv-001": "svenska",
  "sv-se": "svenska (Sverige)",
+ "sw-001": "Kiswahili",
+ "sw-tz": "Kiswahili (Tanzania)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
