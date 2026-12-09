@@ -141,6 +141,10 @@
       "url": "https://causal-analysis-based-on-system-theory.github.io/fa-001/"
     },
     {
+      "locale": "fa-ir",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/fa-ir/"
+    },
+    {
       "locale": "fi-001",
       "url": "https://causal-analysis-based-on-system-theory.github.io/fi-001/"
     },
@@ -189,8 +193,16 @@
       "url": "https://causal-analysis-based-on-system-theory.github.io/gu-001/"
     },
     {
+      "locale": "gu-in",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/gu-in/"
+    },
+    {
       "locale": "ha-001",
       "url": "https://causal-analysis-based-on-system-theory.github.io/ha-001/"
+    },
+    {
+      "locale": "ha-ng",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/ha-ng/"
     },
     {
       "locale": "he-001",

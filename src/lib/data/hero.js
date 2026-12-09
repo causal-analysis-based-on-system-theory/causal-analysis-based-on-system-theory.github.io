@@ -137,6 +137,10 @@ export const HERO = {
   "tagline": "بیشتر دربارهٔ حوادث و رویدادها بیاموزید، بدون سرزنش.",
   "translations": "ترجمه‌ها: "
  },
+ "fa-ir": {
+  "tagline": "بیشتر دربارهٔ حوادث و رویدادها بیاموزید، بدون سرزنش.",
+  "translations": "ترجمه‌ها: "
+ },
  "fi-001": {
   "tagline": "Oppikaa enemmän vaaratilanteista ja onnettomuuksista ilman syyllistämistä.",
   "translations": "Käännökset: "
@@ -185,7 +189,15 @@ export const HERO = {
   "tagline": "ઘટનાઓ અને અકસ્માતોમાંથી વધુ શીખો, દોષારોપણ વિના.",
   "translations": "અનુવાદો: "
  },
+ "gu-in": {
+  "tagline": "ઘટનાઓ અને અકસ્માતોમાંથી વધુ શીખો, દોષારોપણ વિના.",
+  "translations": "અનુવાદો: "
+ },
  "ha-001": {
+  "tagline": "Ku ƙara koyo daga abubuwan da suka faru da hadura, ba tare da zargi ba.",
+  "translations": "Fassarori: "
+ },
+ "ha-ng": {
   "tagline": "Ku ƙara koyo daga abubuwan da suka faru da hadura, ba tare da zargi ba.",
   "translations": "Fassarori: "
  },
@@ -583,6 +595,7 @@ export const ENDONYMS = {
  "eu-001": "Euskara",
  "eu-es": "Euskara (Espainia)",
  "fa-001": "فارسی",
+ "fa-ir": "فارسی (ایران)",
  "fi-001": "suomi",
  "fi-fi": "suomi (Suomi)",
  "fr-001": "français",
@@ -595,7 +608,9 @@ export const ENDONYMS = {
  "gd-001": "Gàidhlig",
  "gd-gb": "Gàidhlig (Alba)",
  "gu-001": "ગુજરાતી",
+ "gu-in": "ગુજરાતી (ભારત)",
  "ha-001": "Hausa",
+ "ha-ng": "Hausa (Najeriya)",
  "he-001": "עברית",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
