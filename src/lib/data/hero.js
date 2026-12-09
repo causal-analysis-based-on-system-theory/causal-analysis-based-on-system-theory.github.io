@@ -117,6 +117,14 @@ export const HERO = {
   "tagline": "Aprenda más de los accidentes e incidentes, sin culpar.",
   "translations": "Traducciones: "
  },
+ "et-001": {
+  "tagline": "Õppige õnnetustest ja vahejuhtumitest rohkem, süüdistamata.",
+  "translations": "Tõlked: "
+ },
+ "et-ee": {
+  "tagline": "Õppige õnnetustest ja vahejuhtumitest rohkem, süüdistamata.",
+  "translations": "Tõlked: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -174,6 +182,8 @@ export const ENDONYMS = {
  "es-001": "Español",
  "es-es": "Español (España)",
  "es-mx": "Español (México)",
+ "et-001": "Eesti",
+ "et-ee": "Eesti (Eesti)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
