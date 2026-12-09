@@ -107,6 +107,8 @@
 - [pt-001](https://causal-analysis-based-on-system-theory.github.io/pt-001/)
 - [pt-br](https://causal-analysis-based-on-system-theory.github.io/pt-br/)
 - [pt-pt](https://causal-analysis-based-on-system-theory.github.io/pt-pt/)
+- [ro-001](https://causal-analysis-based-on-system-theory.github.io/ro-001/)
+- [ro-ro](https://causal-analysis-based-on-system-theory.github.io/ro-ro/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)

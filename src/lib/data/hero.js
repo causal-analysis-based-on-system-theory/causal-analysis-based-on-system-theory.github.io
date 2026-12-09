@@ -397,6 +397,14 @@ export const HERO = {
   "tagline": "Aprenda mais com acidentes e incidentes, sem culpa.",
   "translations": "Traduções: "
  },
+ "ro-001": {
+  "tagline": "Învață mai mult din accidente și incidente, fără învinuiri.",
+  "translations": "Traduceri: "
+ },
+ "ro-ro": {
+  "tagline": "Învață mai mult din accidente și incidente, fără învinuiri.",
+  "translations": "Traduceri: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -512,6 +520,8 @@ export const ENDONYMS = {
  "pt-001": "português",
  "pt-br": "português (Brasil)",
  "pt-pt": "português (Portugal)",
+ "ro-001": "română",
+ "ro-ro": "română (România)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
