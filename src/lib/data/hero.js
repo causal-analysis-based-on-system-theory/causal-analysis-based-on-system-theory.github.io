@@ -77,6 +77,18 @@ export const HERO = {
   "tagline": "Mehr aus Unfällen und Vorfällen lernen – ohne Schuldzuweisung.",
   "translations": "Übersetzungen: "
  },
+ "el-001": {
+  "tagline": "Μάθετε περισσότερα από ατυχήματα και συμβάντα, χωρίς απόδοση ευθυνών.",
+  "translations": "Μεταφράσεις: "
+ },
+ "el-cy": {
+  "tagline": "Μάθετε περισσότερα από ατυχήματα και συμβάντα, χωρίς απόδοση ευθυνών.",
+  "translations": "Μεταφράσεις: "
+ },
+ "el-gr": {
+  "tagline": "Μάθετε περισσότερα από ατυχήματα και συμβάντα, χωρίς απόδοση ευθυνών.",
+  "translations": "Μεταφράσεις: "
+ },
  "en-001": {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
@@ -136,6 +148,9 @@ export const ENDONYMS = {
  "de-001": "Deutsch",
  "de-at": "Deutsch (Österreich)",
  "de-de": "Deutsch (Deutschland)",
+ "el-001": "Ελληνικά",
+ "el-cy": "Ελληνικά (Κύπρος)",
+ "el-gr": "Ελληνικά (Ελλάδα)",
  "en-001": "English",
  "en-gb": "English (Great Britain)",
  "en-us": "English (United States)",
