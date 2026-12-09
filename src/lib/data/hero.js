@@ -497,6 +497,10 @@ export const HERO = {
   "tagline": "Kazalardan ve olaylardan suçlamadan daha fazla şey öğrenin.",
   "translations": "Çeviriler: "
  },
+ "uk-001": {
+  "tagline": "Учіться більше на аваріях та інцидентах, без звинувачень.",
+  "translations": "Переклади: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -637,6 +641,7 @@ export const ENDONYMS = {
  "tl-ph": "Tagalog (Pilipinas)",
  "tr-001": "Türkçe",
  "tr-tr": "Türkçe (Türkiye)",
+ "uk-001": "українська",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
