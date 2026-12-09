@@ -31,6 +31,10 @@
     {
       "locale": "zh-cn",
       "url": "https://causal-analysis-based-on-system-theory.github.io/zh-cn/"
+    },
+    {
+      "locale": "zh-tw",
+      "url": "https://causal-analysis-based-on-system-theory.github.io/zh-tw/"
     }
   ]
 }

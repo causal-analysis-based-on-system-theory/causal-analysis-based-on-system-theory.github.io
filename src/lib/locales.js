@@ -2,7 +2,7 @@
 // its URL slug and source directory under ../locales/ is the lowercase form
 // with "_" replaced by "-". The bare "en" maps to the source-of-truth
 // locale "en-001" (a copy of en-us).
-export const LOCALES = ['ar_001', 'ar_EG', 'en', 'en_GB', 'en_US', 'zh_001', 'zh_CN'];
+export const LOCALES = ['ar_001', 'ar_EG', 'en', 'en_GB', 'en_US', 'zh_001', 'zh_CN', 'zh_TW'];
 
 export const DEFAULT_LOCALE = 'en';
 
@@ -49,7 +49,7 @@ export function routeForLanguages(languages) {
 		const region = parts.find((p, i) => i > 0 && /^([a-z]{2}|\d{3})$/.test(p));
 
 		if (region && LOCALE_SLUGS.includes(`${lang}-${region}`)) return `/${lang}-${region}/`;
-		if (lang === 'zh' && (script === 'hant' || region === 'hk' || region === 'mo' || region === 'tw')) return '/zh-001/';
+		if (lang === 'zh' && (script === 'hant' || region === 'hk' || region === 'mo' || region === 'tw')) return '/zh-tw/';
 		if (lang === 'zh' && script === 'hans') return '/zh-cn/';
 		if (LOCALE_SLUGS.includes(`${lang}-001`)) return `/${lang}-001/`;
 	}

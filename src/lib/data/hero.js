@@ -25,6 +25,10 @@ export const HERO = {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
  },
+ "zh-tw": {
+  "tagline": "從事故和事件中學到更多，而不追究責任。",
+  "translations": "翻譯: "
+ },
  "zh-cn": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -39,5 +43,6 @@ export const ENDONYMS = {
  "en-gb": "English (Great Britain)",
  "en-us": "English (United States)",
  "zh-001": "中文",
- "zh-cn": "简体中文"
+ "zh-cn": "简体中文",
+ "zh-tw": "繁體中文（台灣）"
 };
