@@ -181,6 +181,10 @@ export const HERO = {
   "tagline": "Ionnsaich barrachd à tachartasan is tubaistean, gun choire.",
   "translations": "Eadar-theangachaidhean: "
  },
+ "gu-001": {
+  "tagline": "ઘટનાઓ અને અકસ્માતોમાંથી વધુ શીખો, દોષારોપણ વિના.",
+  "translations": "અનુવાદો: "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -254,6 +258,7 @@ export const ENDONYMS = {
  "ga-ie": "Gaeilge (Éire)",
  "gd-001": "Gàidhlig",
  "gd-gb": "Gàidhlig (Alba)",
+ "gu-001": "ગુજરાતી",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
