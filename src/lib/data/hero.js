@@ -213,6 +213,14 @@ export const HERO = {
   "tagline": "Učiti više iz događaja i nesreća, bez okrivljavanja.",
   "translations": "Prijevodi: "
  },
+ "hu-001": {
+  "tagline": "Többet tanulni az eseményekből és balesetekből, hibáztatás nélkül.",
+  "translations": "Fordítások: "
+ },
+ "hu-hu": {
+  "tagline": "Többet tanulni az eseményekből és balesetekből, hibáztatás nélkül.",
+  "translations": "Fordítások: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -282,6 +290,8 @@ export const ENDONYMS = {
  "hi-np": "हिन्दी (नेपाल)",
  "hr-001": "hrvatski",
  "hr-hr": "hrvatski (Hrvatska)",
+ "hu-001": "magyar",
+ "hu-hu": "magyar (Magyarország)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
