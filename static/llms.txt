@@ -102,6 +102,8 @@
 - [pa-001](https://causal-analysis-based-on-system-theory.github.io/pa-001/)
 - [pcm-001](https://causal-analysis-based-on-system-theory.github.io/pcm-001/)
 - [pcm-ng](https://causal-analysis-based-on-system-theory.github.io/pcm-ng/)
+- [pl-001](https://causal-analysis-based-on-system-theory.github.io/pl-001/)
+- [pl-pl](https://causal-analysis-based-on-system-theory.github.io/pl-pl/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)

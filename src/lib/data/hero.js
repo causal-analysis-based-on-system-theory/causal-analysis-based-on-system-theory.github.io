@@ -377,6 +377,14 @@ export const HERO = {
   "tagline": "Learn more from accidents and incidents, without blame.",
   "translations": "Translations: "
  },
+ "pl-001": {
+  "tagline": "Ucz się więcej z wypadków i incydentów, bez obwiniania.",
+  "translations": "Tłumaczenia: "
+ },
+ "pl-pl": {
+  "tagline": "Ucz się więcej z wypadków i incydentów, bez obwiniania.",
+  "translations": "Tłumaczenia: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -486,7 +494,9 @@ export const ENDONYMS = {
  "nl-nl": "Nederlands (Nederland)",
  "pa-001": "ਪੰਜਾਬੀ",
  "pcm-001": "Naijá",
- "pcm-ng": "Naijá (Naijá)",
+ "pcm-ng": "Naijá (Naijíria)",
+ "pl-001": "polski",
+ "pl-pl": "polski (Polska)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
