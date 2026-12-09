@@ -8,7 +8,7 @@ CAST mērķi var apkopot četros punktos:
 
 * **Cēlonis (Causal)**: nepieņemiet, ka negadījumi notiek viena „pamatcēloņa” vai dažu „iespējamo cēloņu” dēļ, jo izrādās, ka lielākā daļa negadījumu faktiski notiek daudzu savstarpēji mijiedarbīgu cēloņu dēļ.
 
-* **Analīze (Analysis)**: nvainojiet cilvēkus, jo izrādās, ka vairāk var iemācīties, bez vainošanas izvērtējot, kāpēc un kā radās zaudējums, t. i., „jautājiet kāpēc un kā, nevis kurš”.
+* **Analīze (Analysis)**: nevainojiet cilvēkus, jo izrādās, ka vairāk var iemācīties, bez vainošanas izvērtējot, kāpēc un kā radās zaudējums, t. i., „jautājiet kāpēc un kā, nevis kurš”.
 
 * **Sistēma (System)**: neizlabojiet tikai to vienu lietu, kas salūza, jo izrādās, ka gudrāk ir atklāt vairākus cēloņus un tad apsvērt vairākus veidus, kā uzlabot visu sistēmu.
 

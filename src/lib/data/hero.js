@@ -325,6 +325,14 @@ export const HERO = {
   "tagline": "Mācieties vairāk no negadījumiem un incidentiem bez vainošanas.",
   "translations": "Tulkojumi: "
  },
+ "mr-001": {
+  "tagline": "दोषारोपाशिवाय अपघात आणि घटनांमधून अधिक शिका.",
+  "translations": "भाषांतरे: "
+ },
+ "mr-in": {
+  "tagline": "दोषारोपाशिवाय अपघात आणि घटनांमधून अधिक शिका.",
+  "translations": "भाषांतरे: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -422,6 +430,8 @@ export const ENDONYMS = {
  "lt-lt": "lietuvių (Lietuva)",
  "lv-001": "latviešu",
  "lv-lv": "latviešu (Latvija)",
+ "mr-001": "मराठी",
+ "mr-in": "मराठी (भारत)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"

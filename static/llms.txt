@@ -89,6 +89,8 @@
 - [lt-lt](https://causal-analysis-based-on-system-theory.github.io/lt-lt/)
 - [lv-001](https://causal-analysis-based-on-system-theory.github.io/lv-001/)
 - [lv-lv](https://causal-analysis-based-on-system-theory.github.io/lv-lv/)
+- [mr-001](https://causal-analysis-based-on-system-theory.github.io/mr-001/)
+- [mr-in](https://causal-analysis-based-on-system-theory.github.io/mr-in/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)
