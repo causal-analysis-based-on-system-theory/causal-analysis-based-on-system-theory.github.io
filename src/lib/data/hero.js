@@ -221,6 +221,18 @@ export const HERO = {
   "tagline": "Többet tanulni az eseményekből és balesetekből, hibáztatás nélkül.",
   "translations": "Fordítások: "
  },
+ "id-001": {
+  "tagline": "Belajar lebih banyak dari insiden dan kecelakaan, tanpa menyalahkan.",
+  "translations": "Terjemahan: "
+ },
+ "id-id": {
+  "tagline": "Belajar lebih banyak dari insiden dan kecelakaan, tanpa menyalahkan.",
+  "translations": "Terjemahan: "
+ },
+ "id-my": {
+  "tagline": "Belajar lebih banyak dari insiden dan kecelakaan, tanpa menyalahkan.",
+  "translations": "Terjemahan: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -292,6 +304,9 @@ export const ENDONYMS = {
  "hr-hr": "hrvatski (Hrvatska)",
  "hu-001": "magyar",
  "hu-hu": "magyar (Magyarország)",
+ "id-001": "Bahasa Indonesia",
+ "id-id": "Bahasa Indonesia (Indonesia)",
+ "id-my": "Bahasa Indonesia (Malaysia)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
