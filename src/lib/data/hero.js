@@ -441,6 +441,14 @@ export const HERO = {
   "tagline": "Učite se več iz nesreč in incidentov, brez obtoževanja.",
   "translations": "Prevodi: "
  },
+ "sv-001": {
+  "tagline": "Lär dig mer av olyckor och incidenter, utan skuldbeläggning.",
+  "translations": "Översättningar: "
+ },
+ "sv-se": {
+  "tagline": "Lär dig mer av olyckor och incidenter, utan skuldbeläggning.",
+  "translations": "Översättningar: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -567,6 +575,8 @@ export const ENDONYMS = {
  "sk-sk": "slovenčina (Slovensko)",
  "sl-001": "slovenščina",
  "sl-si": "slovenščina (Slovenija)",
+ "sv-001": "svenska",
+ "sv-se": "svenska (Sverige)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
