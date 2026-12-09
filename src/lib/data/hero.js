@@ -145,6 +145,26 @@ export const HERO = {
   "tagline": "Oppikaa enemmän vaaratilanteista ja onnettomuuksista ilman syyllistämistä.",
   "translations": "Käännökset: "
  },
+ "fr-001": {
+  "tagline": "Tirez davantage d’enseignements des incidents et des accidents, sans blâme.",
+  "translations": "Traductions : "
+ },
+ "fr-be": {
+  "tagline": "Tirez davantage d’enseignements des incidents et des accidents, sans blâme.",
+  "translations": "Traductions : "
+ },
+ "fr-ca": {
+  "tagline": "Tirez davantage d’enseignements des incidents et des accidents, sans blâme.",
+  "translations": "Traductions : "
+ },
+ "fr-fr": {
+  "tagline": "Tirez davantage d’enseignements des incidents et des accidents, sans blâme.",
+  "translations": "Traductions : "
+ },
+ "fr-lu": {
+  "tagline": "Tirez davantage d’enseignements des incidents et des accidents, sans blâme.",
+  "translations": "Traductions : "
+ },
  "hi-001": {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
@@ -209,6 +229,11 @@ export const ENDONYMS = {
  "fa-001": "فارسی",
  "fi-001": "suomi",
  "fi-fi": "suomi (Suomi)",
+ "fr-001": "français",
+ "fr-be": "français (Belgique)",
+ "fr-ca": "français (Canada)",
+ "fr-fr": "français (France)",
+ "fr-lu": "français (Luxembourg)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
