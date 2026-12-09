@@ -205,6 +205,14 @@ export const HERO = {
   "tagline": "दोषारोपण के बिना, दुर्घटनाओं और घटनाओं से और अधिक सीखें।",
   "translations": "अनुवाद: "
  },
+ "hr-001": {
+  "tagline": "Učiti više iz događaja i nesreća, bez okrivljavanja.",
+  "translations": "Prijevodi: "
+ },
+ "hr-hr": {
+  "tagline": "Učiti više iz događaja i nesreća, bez okrivljavanja.",
+  "translations": "Prijevodi: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -272,6 +280,8 @@ export const ENDONYMS = {
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
+ "hr-001": "hrvatski",
+ "hr-hr": "hrvatski (Hrvatska)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
