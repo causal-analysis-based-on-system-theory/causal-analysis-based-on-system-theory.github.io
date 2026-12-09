@@ -353,6 +353,18 @@ export const HERO = {
   "tagline": "Lær mer av ulykker og hendelser, uten skyldfordeling.",
   "translations": "Oversettelser: "
  },
+ "nl-001": {
+  "tagline": "Leer meer van ongevallen en incidenten, zonder schuldvraag.",
+  "translations": "Vertalingen: "
+ },
+ "nl-be": {
+  "tagline": "Leer meer van ongevallen en incidenten, zonder schuldvraag.",
+  "translations": "Vertalingen: "
+ },
+ "nl-nl": {
+  "tagline": "Leer meer van ongevallen en incidenten, zonder schuldvraag.",
+  "translations": "Vertalingen: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -457,6 +469,9 @@ export const ENDONYMS = {
  "mt-mt": "Malti (Malta)",
  "nb-001": "norsk bokmål",
  "nb-no": "norsk bokmål (Norge)",
+ "nl-001": "Nederlands",
+ "nl-be": "Nederlands (België)",
+ "nl-nl": "Nederlands (Nederland)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
