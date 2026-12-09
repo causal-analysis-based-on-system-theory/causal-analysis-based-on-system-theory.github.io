@@ -81,6 +81,8 @@
 - [ko-kr](https://causal-analysis-based-on-system-theory.github.io/ko-kr/)
 - [kw-001](https://causal-analysis-based-on-system-theory.github.io/kw-001/)
 - [kw-gb](https://causal-analysis-based-on-system-theory.github.io/kw-gb/)
+- [lb-001](https://causal-analysis-based-on-system-theory.github.io/lb-001/)
+- [lb-lu](https://causal-analysis-based-on-system-theory.github.io/lb-lu/)
 - [zh-001](https://causal-analysis-based-on-system-theory.github.io/zh-001/)
 - [zh-cn](https://causal-analysis-based-on-system-theory.github.io/zh-cn/)
 - [zh-tw](https://causal-analysis-based-on-system-theory.github.io/zh-tw/)

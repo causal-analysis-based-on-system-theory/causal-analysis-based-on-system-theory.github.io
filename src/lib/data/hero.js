@@ -293,6 +293,14 @@ export const HERO = {
   "tagline": "Dyskewgh moy dhyworth troglammow ha hwarvosow, heb yrgh.",
   "translations": "Treylyansow: "
  },
+ "lb-001": {
+  "tagline": "Léiert méi aus Accidenter an Tëschefäll, ouni Schëllzouweisung.",
+  "translations": "Iwwersetzungen: "
+ },
+ "lb-lu": {
+  "tagline": "Léiert méi aus Accidenter an Tëschefäll, ouni Schëllzouweisung.",
+  "translations": "Iwwersetzungen: "
+ },
  "zh-001": {
   "tagline": "从事故和事件中学到更多，而不追究责任。",
   "translations": "翻译: "
@@ -382,6 +390,8 @@ export const ENDONYMS = {
  "ko-kr": "한국어 (대한민국)",
  "kw-001": "Kernewek",
  "kw-gb": "Kernewek (Breten Veur)",
+ "lb-001": "Lëtzebuergesch",
+ "lb-lu": "Lëtzebuergesch (Lëtzebuerg)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
  "zh-tw": "繁體中文（台灣）"
